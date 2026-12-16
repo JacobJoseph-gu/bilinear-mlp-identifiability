@@ -1,0 +1,11 @@
+name = "bilinear_identifiability"
+defaultTargets = ["BilinearIdentifiability"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "6f80c9ea14a406426adb9db69abd289b6ea24d3d"
+
+[[lean_lib]]
+name = "BilinearIdentifiability"
+roots = ["GenericIdentifiability"]
